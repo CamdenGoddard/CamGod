@@ -74,6 +74,21 @@
       </div>
     </article>
 
+    <article class="project project-text">
+      <a class="callcard" href="tel:+17402674987" aria-label="Call the Phonebot demo line at (740) 267-4987">
+        <span class="callcard-label">Live demo line</span>
+        <span class="callcard-number">(740) 267-4987</span>
+        <span class="callcard-note">You'll reach Adam, the AI receptionist for Northside Heating and Air, a made-up HVAC company. Ask about hours or tell him your furnace stopped working.</span>
+        <span class="callcard-fine">Calls end after 5 minutes. US number, standard rates apply.</span>
+      </a>
+      <div class="project-body">
+        <h3>Phonebot</h3>
+        <p class="project-kicker">AI phone receptionist</p>
+        <p>A Python server that answers phone calls for small businesses. One server handles many businesses: the number someone dials picks which business's profile, hours and FAQs the bot uses. Replies stream to the caller sentence by sentence over a WebSocket, so answers start quickly and callers can interrupt. After each call it saves the transcript and emails the owner an AI summary of who called and why.</p>
+        <p class="stack">Python, FastAPI, Twilio ConversationRelay, WebSockets, Anthropic API, pytest, Railway</p>
+      </div>
+    </article>
+
     <article class="project">
       <a class="project-media" href="https://bycbookkeeping.com" aria-label="Open the B&amp;C Bookkeeping website">
         <img src="assets/bcbookkeeping.jpg" alt="B&amp;C Bookkeeping home page with the headline Bookkeeping Services for Small Businesses" loading="lazy" width="1100" height="700">
