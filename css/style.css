@@ -197,7 +197,6 @@ main, .footer {
 .about-grid { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 40px; align-items: start; }
 .headshot { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--card-border); background: #fff; }
 .about-text p { margin: 0 0 16px; max-width: 38em; color: var(--ink-2); }
-.about-text p:first-child { color: var(--ink); }
 
 .contact-email {
   font-size: clamp(1.6rem, 5vw, 3rem);
