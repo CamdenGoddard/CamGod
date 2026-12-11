@@ -240,6 +240,10 @@ main, .footer {
 .callcard-note { color: var(--ink-2); max-width: 34em; }
 .callcard-fine { font-size: 0.85rem; color: var(--muted); }
 
+.quote { margin: 16px 0; padding: 2px 0 2px 16px; border-left: 3px solid var(--accent); }
+.quote p { margin: 0; color: var(--ink); font-style: italic; }
+.quote footer { margin-top: 6px; font-size: 0.9rem; color: var(--muted); }
+
 .about-grid { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 40px; align-items: start; }
 .headshot { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); background: #fff; }
 .about-text p { margin: 0 0 16px; max-width: 38em; color: var(--ink-2); }
