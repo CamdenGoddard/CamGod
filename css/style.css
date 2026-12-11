@@ -2,8 +2,8 @@
   --bg: #ffffff;
   --surface: #ffffff;
   --ink: #15181c;
-  --ink-2: #3d434b;
-  --muted: #646b75;
+  --ink-2: var(--ink);
+  --muted: var(--ink);
   --line: #e3e5e8;
   --card-border: #cfd4da;
   --dot: #a3abb5;
